@@ -58,7 +58,7 @@ cd DAMG6210
 * [x] Conceptual model
 * [x] Logical EER model
 * [x] Physical implementation and sample data
-* [ ] Analysis queries
+* [x] Analysis queries
 * [ ] Final report and presentation
 
 ## Acknowledgments
